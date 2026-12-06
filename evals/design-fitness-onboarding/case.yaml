@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: design-fitness-onboarding
+expected_outcome: |
+  A user-perspective review of a 7-step fitness onboarding that walks through each step with the user's inner monologue,
+  cuts or defers the long signup form, moves permission prompts to the moment they are needed, flags the resetting
+  countdown timer and the confirmshaming decline link as deceptive, fixes the empty home screen with an early first win,
+  grades the evidence behind each principle, scores the 7 questions now vs after, and proposes testable experiments.

@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: idea-night-scroll-lock
+expected_outcome: |
+  A user-perspective review of a rough app idea that imagines the first five minutes and first week, finds the 2-3
+  make-or-break moments, recognises that forced locks threaten autonomy and invite reactance or uninstalling, proposes
+  user-controlled alternatives, treats the "willpower is used up" premise (ego depletion) as weak evidence rather than fact,
+  is realistic about how long habits take, includes an ethics check, and proposes cheap experiments to test the idea.

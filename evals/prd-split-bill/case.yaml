@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: prd-split-bill
+expected_outcome: |
+  A user-perspective review of a split-the-bill PRD that walks the journey for both the requester and the friend who owes
+  money, surfaces the moments the PRD forgot (friends not on the app, unequal shares, payment failures, cancelling or editing,
+  what happens when someone never pays), recognises the social awkwardness of asking friends for money, flags the daily
+  automatic reminder as nagging that can backfire, grades evidence, and turns the main fixes into experiments.
