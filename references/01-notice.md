@@ -65,3 +65,11 @@ Evidence key: 🟢 strong · 🟡 mixed / context-dependent · 🔴 failed repli
 - **Evidence:** 🟢 Thompson & Spencer (1966) on habituation; Anderson et al. (2015) showed brain responses to repeated security warnings drop quickly.
 - **Apply:** Save warnings and confirmations for consequential, rare actions. Vary or escalate truly critical warnings. Ration notifications — every unnecessary one weakens the next important one.
 - **Make it click:** The boy who cried wolf — taught by product teams every time they confirm "Are you sure?" on trivial actions.
+
+## Satisficing — users scan, they don't read
+💭 *"Blah blah blah… there's a button. Tap."*
+- **What it is:** People don't look for the best option; they take the first one that seems good enough. On screens they scan for words that match their goal, skip the rest, and muddle through rather than learn how something works.
+- **Evidence:** 🟢 Herbert Simon coined "satisficing" (1956). Eye-tracking and log studies agree that people read little: one large analysis estimated users read at most about 28% of the words on an average page visit, more likely around 20% (Nielsen, 2008, using data from Weinreich et al., 2008). Carroll & Rosson (1987) named the "paradox of the active user": people skip manuals and tutorials to get going, even when learning first would save them time.
+- **Apply:** Write for scanners — put the key word first in headings, buttons and list items ("Refund status", not "Click here to know the status of your refund"). One idea per paragraph. Assume tutorials, tooltips and onboarding carousels will be skipped; teach in context, at the moment of need. Make the first reasonable-looking choice the right one, because that's the one people will pick.
+- **Dark side:** Burying the important part (auto-renewal, fees, data sharing) in text you know nobody reads, then calling it "disclosed".
+- **Make it click:** Herbert Simon's ant on the beach: its path looks complicated, but the complexity belongs to the beach, not the ant (*The Sciences of the Artificial*, 1969, paraphrased). When users seem "irrational" on your screen, look at the screen.

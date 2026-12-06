@@ -77,6 +77,14 @@ Evidence key: 🟢 strong · 🟡 mixed / context-dependent · 🔴 failed repli
 - **Apply:** Defaults for most, "More options" for the few. Let the system handle complexity (auto-detect bank from IFSC) instead of asking.
 - **Make it click:** Marcus Aurelius: "Occupy thyself with few things, says the philosopher, if thou wouldst be tranquil." (*Meditations* 4.24, trans. George Long, 1862)
 
+## Information scent
+💭 *"I need my statement. 'Reports'? 'Documents'? 'More'? …I'll try 'More'."*
+- **What it is:** People navigate like animals foraging for food: at every click they follow the label that "smells" most like what they want, and they give up when the scent goes cold.
+- **Evidence:** 🟢 Information foraging theory (Pirolli & Card, 1999), backed by lab models and decades of usability testing; Jared Spool (@jmspool) made "scent of information" a practitioner staple.
+- **Apply:** Label links and menu items in the user's words for their goal ("Download statement"), not your org chart ("Documents & Reports"). The page after a click should confirm the scent at once — repeat the words they clicked in its heading. Avoid vague catch-alls ("More", "Explore", "Resources"). When search fails, read what people typed: that's their vocabulary.
+- **Dark side:** Bait labels — a "Download" button that leads to an upsell, or a "Cancel" link that leads three screens deep into retention offers.
+- **Make it click:** A bee doesn't read a map of the garden; it follows the strongest smell. Your navigation menu is the garden.
+
 ## Plain language
 💭 *"Just tell me what happens to my money."*
 - **What it is:** Short words, short sentences, active voice, the user's vocabulary.

@@ -47,6 +47,14 @@ Evidence key: 🟢 strong · 🟡 mixed / context-dependent · 🔴 failed repli
 - **Apply:** Put the right signal next to the scary moment: "Your money is held by <partner bank>" beside the deposit button, not on the About page.
 - **Dark side:** Fake badges and borrowed logos.
 
+## Who's saying it — authority & liking
+💭 *"A doctor recommends it… and my cousin uses it. OK, fine."*
+- **What it is:** People are persuaded more easily by credible experts (authority) and by people they like or feel similar to (liking). The messenger matters as much as the message.
+- **Evidence:** 🟡 A review of five decades of research found high-credibility sources usually persuade more, though it depends on the audience and topic (Pornpitakpan, 2004). People were more likely to agree to a stranger's request when they believed they shared a birthday with them (Burger et al., 2004) — even trivial similarity helps. Cialdini, *Influence* (1984; new ed. 2021).
+- **Apply:** Match the messenger to the doubt. For "is this safe and correct?", use real expertise — a named, qualified person and how the advice was checked. For "is this for people like me?", use peers — testimonials from users with the same job, city or situation. Real names, real faces, real context.
+- **Dark side:** Fake experts, actors in white coats, paid influencers without disclosure, stock photos posing as "people like you".
+- **Make it click:** The shopkeeper in your lane who tells you which app he uses beats any billboard: he's an expert in his own shop and one of your own people — authority and liking in a single voice.
+
 ## Costly signals
 💭 *"They actually called me back. They care."*
 - **What it is:** Signals that are costly to fake are believed. Effort, generosity and commitment communicate more than claims.

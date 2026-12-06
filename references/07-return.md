@@ -28,6 +28,14 @@ Evidence key: 🟢 strong · 🟡 mixed / context-dependent · 🔴 failed repli
 - **Evidence:** ⚪ practitioner framework; consistent with habit research.
 - **Apply:** Make the product's core loop the system (auto-save ₹50 a day) and the goal the scoreboard.
 
+## Commitment & consistency — a small yes, then a bigger one
+💭 *"I said I'd save ₹500 a week. I'm not breaking my own promise."*
+- **What it is:** Once people commit — especially actively, in their own words, or in public — they tend to act consistently with it. A small first yes makes a later, bigger yes easier (foot-in-the-door). And people who know they'll be tempted sometimes choose to tie their own hands (commitment devices).
+- **Evidence:** 🟡 Foot-in-the-door (Freedman & Fraser, 1966) is real but small and conditional in meta-analyses (Burger, 1999). Commitment devices work well for the people who choose them: in Save More Tomorrow, employees committed in advance to save from future pay rises, and savings rates rose from about 3.5% to 13.6% over 40 months (Thaler & Benartzi, 2004); a commitment savings account in the Philippines increased savings (Ashraf, Karlan & Yin, 2006, in a paper titled "Tying Odysseus to the Mast"). But take-up is usually low — most people don't choose to bind themselves.
+- **Apply:** Start with a small, genuine first commitment the user chooses or writes themselves ("What's one thing you're saving for?"). Let users set their own rules in a calm moment and hold them to it gently later, with a visible, honest way out. Ask for commitments about the future ("from next month") — present bias is weaker there.
+- **Dark side:** Turning a tiny yes into a big one the user never agreed to (a free trial that silently becomes an annual plan); locking people into commitments they can no longer change.
+- **Make it click:** Odysseus had his crew tie him to the mast so he could hear the Sirens without steering onto the rocks (Homer, *Odyssey*, Book 12). The best commitment devices are ropes users tie themselves — and can untie once they're in open water.
+
 ## Self-determination: autonomy, competence, relatedness
 💭 *"I'm getting better at this, it's my choice, and my friends are here."*
 - **What it is:** Lasting motivation comes from feeling in control, feeling capable, and feeling connected to others.
@@ -63,9 +71,17 @@ Evidence key: 🟢 strong · 🟡 mixed / context-dependent · 🔴 failed repli
 ## Stored value & investment
 💭 *"All my data, history and contacts are here."*
 - **What it is:** The more users put in — content, data, reputation, setup — the more the product is worth to them, and the more it improves for them.
-- **Evidence:** ⚪ Eyal, *Hooked* (2014); 🟡 related to the endowment effect (Kahneman, Knetsch & Thaler, 1990; debated by Plott & Zeiler, 2005).
+- **Evidence:** ⚪ Eyal, *Hooked* (2014); related to the endowment effect — see "Sunk cost & endowment" below.
 - **Apply:** Make sure what users invest makes the product genuinely better for them (better recommendations, faster checkout).
 - **Dark side:** Holding data hostage — making it hard to export or leave.
+
+## Sunk cost & endowment — what I've put in, what I already have
+💭 *"I've paid for the whole year, so I should go… and I'm not cancelling — all my playlists are here."*
+- **What it is:** People value what they own more than the same thing they don't own yet (endowment effect), and keep going with something because of what they've already spent (sunk cost) — even when it no longer makes sense.
+- **Evidence:** 🟢 Endowment: in the classic mug study, owners asked more than twice what buyers would pay ($5.75 versus $2.25; Kahneman, Knetsch & Thaler, 1990), and large recent surveys still find most people value things more once they own them (Chapman et al., 2017–2023), though the cause is debated. 🟡 Sunk cost: theatre-goers who paid full price attended more plays early in the season than those given discounts (Arkes & Blumer, 1985); money-based sunk cost effects replicate fairly consistently, effort-based ones less so. The pull fades with time: gym attendance peaked just after members paid and fell away as the payment receded (Gourville & Soman, 1998).
+- **Apply:** Let people feel ownership early and honestly — a trial with their own data in it, a plan with their name on it. In cancellation flows, name real value they'd lose ("Your 230 saved recipes stay here for 90 days if you come back") instead of guilt. For prepaid products, prompt use soon after payment, while the commitment is fresh.
+- **Dark side:** Using sunk cost to trap people ("You've invested so much — don't quit now!") and holding their stuff hostage when they leave.
+- **Make it click:** The "Concorde fallacy": Britain and France kept funding the supersonic jet long after it was clear it would never pay back, partly because so much had already been spent. Users reason the same way about your product — and that only helps you while it's honest.
 
 ## Identity — careful with the hype
 💭 *"I'm a runner now."*

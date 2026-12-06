@@ -49,6 +49,14 @@ Evidence key: 🟢 strong · 🟡 mixed / context-dependent · 🔴 failed repli
 - **Apply:** Use specific, relevant proof ("4,200 shop owners in Jaipur use this") at the moment of doubt, not as decoration.
 - **Dark side:** Fake reviews, invented counters ("37 people viewing now").
 
+## Social norms — what "everyone" does, and the backfire
+💭 *"Most people don't pay this on time anyway. Why should I?"*
+- **What it is:** Telling people what most others do (a descriptive norm) pulls behaviour towards it — in both directions. Highlight a common bad behaviour and you can spread it. What others *approve of* (an injunctive norm) can counter that.
+- **Evidence:** 🟢 in large field trials. Home energy reports comparing households with their neighbours cut energy use by about 2% on average (Allcott, 2011). Tax letters saying most people pay on time increased payments (Hallsworth et al., 2017). The backfire is real too: households already using less than average used *more* after seeing the average — unless the report added a smiley face of approval (Schultz et al., 2007).
+- **Apply:** Highlight the positive majority ("9 in 10 shop owners near you settle within 7 days" — if true). Never publicise a widespread bad behaviour in order to fight it ("Lakhs of people fall for this scam!" normalises it; say what to do instead). For people already doing well, add approval so they don't drift towards the average.
+- **Dark side:** Invented or cherry-picked norms; comparisons that shame people or make them feel watched.
+- **Make it click:** At Arizona's Petrified Forest, a sign saying many past visitors had taken wood led to roughly four times as much theft as a sign simply asking people not to — about 8% versus under 2% (Cialdini et al., 2006). The warning advertised the crime.
+
 ## Reciprocity — give before you ask
 💭 *"They helped me first. OK, I'll sign up."*
 - **What it is:** People feel inclined to return a favour.
@@ -63,6 +71,14 @@ Evidence key: 🟢 strong · 🟡 mixed / context-dependent · 🔴 failed repli
 - **Apply:** Give an immediate, visible benefit for a long-term behaviour (saving, health, learning). Move costs later, benefits earlier — honestly.
 - **Make it click:** Kabir: "Kaal kare so aaj kar, aaj kare so ab" — do tomorrow's work today, today's now. The user's mind runs the reverse; design for it.
 
+## Optimism about our future selves
+💭 *"I'll definitely use it every day. The annual plan works out cheaper."*
+- **What it is:** People plan for an ideal future self with more time, energy and discipline than they'll actually have. They overestimate how much they'll use what they buy and underestimate how long things take.
+- **Evidence:** 🟢 Gym members on contracts of over $70 a month paid about 70% more than they would have paid per visit for the visits they actually made (DellaVigna & Malmendier, 2006). Students predicted finishing their theses far sooner than they did — the "planning fallacy" (Buehler, Griffin & Ross, 1994).
+- **Apply:** Design for the user's real Tuesday, not their New Year's resolution. Default to the smaller commitment (monthly, a short pass) and suggest upgrading once usage proves it's worth it ("You used it 14 times this month — annual would save you ₹1,200"). Plan for the first lapse and make pausing easy. In a PRD, question any adoption estimate built on what users *say* they'll do.
+- **Dark side:** Business models that depend on "breakage" — people paying for what they over-optimistically bought and never use. Short-term revenue, long-term resentment.
+- **Make it click:** Aesop's milkmaid walks to market with a pail on her head, planning the eggs, the chickens, the new dress — tosses her head with pride, and spills the milk. Users buy for the dress; design for the pail.
+
 ## Curiosity gap
 💭 *"What's my score? I have to know."*
 - **What it is:** A gap between what we know and want to know creates a pull to close it.
@@ -76,6 +92,14 @@ Evidence key: 🟢 strong · 🟡 mixed / context-dependent · 🔴 failed repli
 - **Evidence:** 🟡 Shampanier, Mazar & Ariely (2007).
 - **Apply:** A free first step (free trial, free first transfer) can lower the barrier dramatically. Be clear about what happens after.
 - **Dark side:** "Free" trials that auto-charge without clear reminders.
+
+## Scarcity & urgency — only when true
+💭 *"Only 2 rooms left at this price? Better book now."*
+- **What it is:** Things feel more valuable when they're rare or about to go away, and a real deadline gets people to act instead of postponing.
+- **Evidence:** 🟡 The same cookies were rated more desirable from a jar of 2 than a jar of 10 (Worchel, Lee & Adewole, 1975). A meta-analysis of 131 studies found scarcity messages raise purchase intent, with the effect depending on the kind of scarcity and product (Barton, Zlatevska & Oppewal, 2022) — but another meta-analysis found limited-time and limited-quantity cues on their own did not reliably raise purchases (Ladeira et al., 2023). Deadlines do help follow-through: café gift certificates valid for three weeks were redeemed more often than ones valid for two months (Shu & Gneezy, 2010).
+- **Apply:** Use scarcity only when it's true, and say why ("12 seats left — the hall holds 200", "Price rises on 1 April because our supplier's does"). Give honest deadlines to things users want to do but keep putting off (claim a reward, use a voucher, finish setup). Never reset a timer.
+- **Dark side:** The most abused principle in UX: fake countdowns, invented stock levels, "3 people are looking at this". See `ethics.md`.
+- **Make it click:** Adam Smith's diamond–water paradox (*The Wealth of Nations*, 1776): nothing is more useful than water, yet it buys almost nothing; a diamond is nearly useless, yet buys a great deal. Rarity creates the feeling of value — which is exactly why faking rarity is lying.
 
 ## Decoy effect
 💭 *"The large is only ₹30 more than the medium…"*

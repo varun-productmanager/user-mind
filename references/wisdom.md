@@ -30,6 +30,9 @@ Use these to explain *why* a fix matters in a way a team remembers. One good ide
 | **Kabir** | "Kaal kare so aaj kar, aaj kare so ab" — do tomorrow's work today, today's work now. | Present bias, reducing procrastination |
 | **Kabir** | "Dheere dheere re mana, dheere sab kuch hoye; mali seenche sau ghada, ritu aaye phal hoye" — everything happens slowly; the gardener waters a hundred pots, fruit comes in its season. | Habit formation takes time; patience in retention |
 | **Kabir** | "Bada hua to kya hua, jaise ped khajoor; panthi ko chhaya nahi, phal lage ati door" — what use is being big like a date palm, giving no shade to the traveller and fruit too high to reach? | Features that look impressive but don't serve the user |
+| **Homer**, *Odyssey* Book 12 | Odysseus has his crew tie him to the mast so he can hear the Sirens without wrecking the ship. | Commitment devices: let users bind their future selves, by choice |
+| **Aesop**, "The Milkmaid and Her Pail" | Planning the eggs, chickens and new dress, she tosses her head and spills the milk. | Optimism about future selves; planning for the real user |
+| **Adam Smith**, *The Wealth of Nations* (1776) | The diamond–water paradox: water is most useful yet cheap; diamonds are nearly useless yet dear. | Scarcity shapes perceived value — and why faking it is lying |
 
 ## Short verified quotes from the modern era
 

@@ -51,11 +51,27 @@ Evidence key: 🟢 strong · 🟡 mixed / context-dependent · 🔴 failed repli
 - **Evidence:** ⚪ Norman (1988/2013); Reason, *Human Error* (1990); poka-yoke ("mistake-proofing") from Toyota's Shigeo Shingo.
 - **Apply:** Prevent: constrain inputs, show the payee's name before paying, disable impossible actions. Forgive: undo beats "Are you sure?" — offer undo for a few seconds instead of confirmation dialogs on reversible actions.
 
+## Feedback & visibility of system status
+💭 *"Did it go through? I'll tap again… wait, did I just pay twice?"*
+- **What it is:** After every action, people need to see that it registered, what state things are in now, and what happens next. Without that, they repeat actions, abandon them, or panic.
+- **Evidence:** ⚪ "Visibility of system status" is the first of Jakob Nielsen's ten usability heuristics (1994). Don Norman calls the problem the "gulf of evaluation": the gap between doing something and being able to tell whether it worked (*The Design of Everyday Things*). "Speed & response time" above says how quickly the feedback must arrive.
+- **Apply:** Every tap visibly changes something within about 0.1 s (button state, spinner, haptic). Disable the button after submit so nobody pays twice. Confirm outcomes in plain words with the key details ("₹2,400 sent to Rohan · Ref 4821 · 9:42 PM"). Show the current state of anything ongoing (order, refund, verification) where users will look for it — not only in a notification they may have swiped away.
+- **Dark side:** Fake feedback — progress bars unrelated to progress, "processing" screens that exist only to slow people down.
+- **Make it click:** We press an already-lit lift button again when we're not sure it registered. Your "Pay" button is that lift button — with money attached.
+
 ## Accept messy input (Postel's Law)
 💭 *"It says invalid number. I typed it correctly — with spaces!"*
 - **What it is:** Be liberal in what you accept and strict in what you output.
 - **Evidence:** ⚪ Jon Postel (1980), an engineering principle applied to UX.
 - **Apply:** Accept phone numbers with spaces, +91 or 0; dates in any sensible format; pasted OTPs. Clean it up yourself.
+
+## The pain of paying
+💭 *"₹499 in cash? Hmm… On UPI? Done before I even thought about it."*
+- **What it is:** Paying hurts a little, and how much depends on how paying feels: handing over cash usually hurts more than a card, and a card more than an invisible auto-debit. People also keep mental "accounts" — grocery money, fun money, a bonus that feels free — and spend differently from each (mental accounting).
+- **Evidence:** 🟡 Prelec & Loewenstein (1998) on the pain of paying; Thaler (1985, 1999) on mental accounting. A 2024 meta-analysis of 71 papers found a small but real "cashless effect" on spending that has weakened over time (Schomburgk, Belli & Hoffmann, 2024); a mega-replication of 13 preregistered studies with over 32,000 participants confirmed that cash feels more painful than card. Among very digital users the gap may shrink or even flip, so test with your own users. Earmarking works for good too: labourers in rural India saved more when wages were split into labelled envelopes, especially envelopes with photos of their children (Soman & Cheema, 2011).
+- **Apply:** Separating payment from use (prepaid passes, bundles, subscriptions) makes use feel free — good for engagement, but see the dark side. Show the total clearly at the moment of commitment. Before large or recurring debits, an honest heads-up protects trust. Use mental accounts for good: savings pots named after goals ("Goa trip", "Riya's school fees") get raided less than one general balance.
+- **Dark side:** Removing every trace of pain from spending to drive spending people later regret — one-tap credit, quiet auto-debits, "only ₹99 a week" for an annual commitment.
+- **Make it click:** In one study, people bid substantially more for sports tickets when they were told they'd pay by credit card rather than cash (Prelec & Simester, 2001). The ticket didn't change; the pain did.
 
 ## Break big tasks into small steps
 💭 *"This looks endless."* vs *"Just 3 quick steps."*

@@ -23,13 +23,13 @@ Users never think "Hick's Law". At every step they silently ask seven questions,
 
 | # | The user asks | What's at play |
 |---|---|---|
-| 1 | **Do I notice it?** | attention, visual hierarchy, banner blindness, habituation |
-| 2 | **Do I get it?** | cognitive load, mental models, conventions, curse of knowledge |
-| 3 | **Do I want it?** | jobs to be done, Delta 4, loss aversion, framing, anchoring |
-| 4 | **Can I do it — right now?** | friction, defaults, Fitts's law, response time, error forgiveness |
-| 5 | **Do I trust it?** | ability-benevolence-integrity, uncertainty, permissions, credibility |
+| 1 | **Do I notice it?** | attention, visual hierarchy, banner blindness, habituation, satisficing (users scan, they don't read) |
+| 2 | **Do I get it?** | cognitive load, mental models, conventions, curse of knowledge, information scent |
+| 3 | **Do I want it?** | jobs to be done, Delta 4, loss aversion, framing, anchoring, scarcity, social norms, optimism about our future selves |
+| 4 | **Can I do it — right now?** | friction, defaults, Fitts's law, response time, feedback, error forgiveness, the pain of paying |
+| 5 | **Do I trust it?** | ability-benevolence-integrity, uncertainty, permissions, credibility, authority & liking |
 | 6 | **How did that feel?** | peak–end rule, goal-gradient, endowed progress, tone of voice |
-| 7 | **Will I come back?** | habits, cues, self-determination, streaks, fresh starts, reactance |
+| 7 | **Will I come back?** | habits, cues, commitment & consistency, self-determination, streaks, sunk cost, fresh starts, reactance |
 
 ## What you get
 
@@ -46,11 +46,11 @@ Users never think "Hick's Law". At every step they silently ask seven questions,
 
 ## What makes it different
 
-**1. It's honest about evidence.** Behavioural science has had a replication crisis. All 74 principles are graded 🟢 strong · 🟡 mixed · 🔴 failed replication · ⚪ framework. It knows that ego depletion, the jam-study version of choice overload, the Zeigarnik memory effect, "21 days to form a habit" and "7±2 menu items" didn't hold up, and it tells you what to rely on instead. That's usually the line that earns credibility in a review.
+**1. It's honest about evidence.** Behavioural science has had a replication crisis. All 84 principles are graded 🟢 strong · 🟡 mixed · 🔴 failed replication · ⚪ framework. It knows that ego depletion, the jam-study version of choice overload, the Zeigarnik memory effect, "21 days to form a habit" and "7±2 menu items" didn't hold up, and it tells you what to rely on instead. That's usually the line that earns credibility in a review.
 
 **2. It thinks like a person, not a checklist.** The inner monologue is the heart of it: *"Why does a water-reminder app need my location?"* lands in a way that "privacy concerns may arise" never will.
 
-**3. It explains with wisdom, not jargon.** Lao Tzu on why empty space makes a room useful. Marcus Aurelius on doing few things. Kabir on why habits ripen slowly. Aristotle on ethos, pathos and logos as the three parts of trust. Plus ideas from people PMs follow on X: Kunal Shah's Delta 4, Rory Sutherland on psychological solutions, Shreyas Doshi on product sense, Julie Zhuo on how products make people feel, Jared Spool's $300 million button. Each one is paraphrased and linked to its source.
+**3. It explains with wisdom, not jargon.** Lao Tzu on why empty space makes a room useful. Marcus Aurelius on doing few things. Kabir on why habits ripen slowly. Odysseus tied to the mast as the first commitment device. Aesop's milkmaid, spilling the milk while planning the dress. Aristotle on ethos, pathos and logos as the three parts of trust. Plus ideas from people PMs follow on X: Kunal Shah's Delta 4, Rory Sutherland on psychological solutions, Shreyas Doshi on product sense, Julie Zhuo on how products make people feel, Jared Spool's $300 million button. Each one is paraphrased and linked to its source.
 
 **4. Ethics is built in.** Every principle has a dark side, and the skill names it. It flags fake urgency, confirmshaming, sneaking, hard-to-cancel flows and other deceptive patterns even when you didn't ask.
 
@@ -83,7 +83,7 @@ git clone https://github.com/varun-productmanager/user-mind.git ~/.claude/skills
 ```
 SKILL.md                  the process the agent follows
 references/
-  01-notice.md … 07-return.md   74 principle cards, one file per question
+  01-notice.md … 07-return.md   84 principle cards, one file per question
   minds.md                the user "minds" to walk through as
   ethics.md               the light/dark test and deceptive patterns
   wisdom.md               philosophy, books, voices from X, and quoting rules
