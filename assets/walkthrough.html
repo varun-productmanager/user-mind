@@ -3,89 +3,169 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>User Mind Walkthrough — {{PRODUCT}}</title>
+<title>User Mind — {{PRODUCT / SCREEN}}</title>
 <!--
-  User Mind comic-strip template.
-  Fill one .panel per step of the journey. Keep monologue short (1–3 lines).
-  Evidence chip classes: ev-strong (🟢), ev-mixed (🟡), ev-shaky (🔴), ev-frame (⚪).
-  Verdict classes on .panel: ok, warn, bad.
-  Delete these comments and the example panels when you fill it in.
+  USER MIND ONE-PAGER — template
+  One page, read top to bottom in about a minute. Each section answers one question:
+    Verdict  → how is it doing? (one sentence + 7-question scorecard)
+    1        → what is the user thinking? (thought bubbles only, no principles here)
+    2        → what should we change? (before → after, one line of why, then the science and the art side by side)
+    3        → what should we keep?
+  Rules:
+  - Plain words in the story; principle names live only in the blue "psychology" boxes and the footer.
+  - Scorecard bars: 5 <i> per row. class="now" for the current score, class="gain" for points added after fixes, plain <i> for the rest.
+  - Journey moments: class good / warn / bad; status pill in 1–2 words ("Feels calm", "Hesitates", "Stuck").
+  - Fixes: top 3–5 only, ranked. Each needs a before, an after (real copy), a why sentence, an impact·effort tag,
+    a psychology/heuristic box (1–2 principles, evidence grade, one plain line each) and a "Make it click" box.
+  - "Make it click" follows references/wisdom.md: verbatim only for public-domain texts and the verified quotes listed there;
+    modern product/design leaders are paraphrased, named and linked. Never invent a quote.
+  - Delete this comment and all example content when filling in.
 -->
 <style>
-  :root {
-    --ink: #1d1d1f; --muted: #6b6b70; --paper: #fbfaf7; --card: #ffffff;
-    --ok: #2e7d32; --warn: #b26a00; --bad: #c62828; --line: #e6e3dc;
-    --strong: #2e7d32; --mixed: #b28704; --shaky: #c62828; --frame: #8a8a8f;
+  :root{
+    --ink:#1c1c1e; --muted:#6e6e73; --soft:#f5f4f0; --card:#fff; --line:#e7e5df;
+    --good:#2e7d32; --good-bg:#e9f5ea; --warn:#b26a00; --warn-bg:#fff4e0; --bad:#c62828; --bad-bg:#fdecea;
+    --accent:#3d5afe;
   }
-  * { box-sizing: border-box; }
-  body { margin: 0; font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--paper); }
-  header { max-width: 1100px; margin: 0 auto; padding: 40px 24px 8px; }
-  h1 { font-size: 28px; margin: 0 0 6px; }
-  .sub { color: var(--muted); margin: 0 0 4px; }
-  .oneline { margin: 16px 0 0; padding: 14px 18px; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--ink); border-radius: 10px; }
-  .strip { max-width: 1100px; margin: 0 auto; padding: 24px; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
-  .panel { background: var(--card); border: 2px solid var(--ink); border-radius: 14px; padding: 18px; display: flex; flex-direction: column; gap: 12px; box-shadow: 4px 4px 0 var(--ink); }
-  .panel.ok { border-color: var(--ok); box-shadow: 4px 4px 0 var(--ok); }
-  .panel.warn { border-color: var(--warn); box-shadow: 4px 4px 0 var(--warn); }
-  .panel.bad { border-color: var(--bad); box-shadow: 4px 4px 0 var(--bad); }
-  .step { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
-  .screen { font-weight: 650; font-size: 18px; }
-  .shot { background: #f1efe9; border: 1px dashed var(--line); border-radius: 8px; padding: 10px 12px; font-size: 14px; color: var(--muted); }
-  .bubble { position: relative; background: #fff8dc; border: 2px solid var(--ink); border-radius: 18px; padding: 12px 14px; font-style: italic; }
-  .bubble::after { content: ""; position: absolute; left: 26px; bottom: -12px; width: 18px; height: 18px; background: #fff8dc; border-right: 2px solid var(--ink); border-bottom: 2px solid var(--ink); transform: rotate(45deg); }
-  .who { font-size: 13px; color: var(--muted); margin-top: 6px; }
-  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-  .chip { font-size: 12px; padding: 3px 9px; border-radius: 999px; border: 1px solid currentColor; }
-  .ev-strong { color: var(--strong); } .ev-mixed { color: var(--mixed); } .ev-shaky { color: var(--shaky); } .ev-frame { color: var(--frame); }
-  .q { font-size: 12px; color: var(--muted); }
-  .fix { border-top: 1px solid var(--line); padding-top: 10px; }
-  .fix b { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
-  .before, .after { font-size: 14px; padding: 6px 10px; border-radius: 6px; margin-top: 6px; }
-  .before { background: #fdecea; text-decoration: line-through; color: #7a2b25; }
-  .after { background: #e8f5e9; color: #1b5e20; }
-  .art { font-size: 14px; color: var(--muted); border-left: 3px solid var(--line); padding-left: 10px; }
-  footer { max-width: 1100px; margin: 0 auto; padding: 8px 24px 48px; color: var(--muted); font-size: 13px; }
-  .legend span { margin-right: 14px; }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--soft);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  .page{max-width:920px;margin:0 auto;padding:40px 22px 56px}
+  .eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+  h1{font-size:30px;line-height:1.2;margin:0 0 18px}
+  h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:44px 0 14px;display:flex;align-items:center;gap:10px}
+  h2 .n{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--ink);color:#fff;font-size:12px;letter-spacing:0}
+
+  /* Verdict */
+  .verdict{background:var(--card);border-radius:16px;padding:22px 24px;border:1px solid var(--line);display:grid;grid-template-columns:1.25fr 1fr;gap:28px}
+  .verdict .line{font-size:20px;line-height:1.45;margin:0}
+  .verdict .line b{background:linear-gradient(transparent 60%,#ffe08a 60%)}
+  .verdict .who{margin:14px 0 0;color:var(--muted);font-size:14px}
+  .score{display:grid;gap:7px;align-content:start}
+  .score .row{display:grid;grid-template-columns:128px 1fr 46px;align-items:center;gap:10px;font-size:13.5px}
+  .bar{display:grid;grid-template-columns:repeat(5,1fr);gap:3px}
+  .bar i{height:10px;border-radius:3px;background:#ecebe6}
+  .bar i.now{background:var(--ink)}
+  .bar i.gain{background:transparent;border:2px solid var(--accent)}
+  .score .num{color:var(--muted);font-variant-numeric:tabular-nums;text-align:right}
+  .score .legend{font-size:12px;color:var(--muted);margin-top:4px}
+  .score .legend span{display:inline-block;width:12px;height:8px;border-radius:2px;margin:0 4px 0 10px;vertical-align:middle}
+
+  /* 1. Journey */
+  .journey{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .moment{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 16px 14px;border-top:5px solid var(--line)}
+  .moment.good{border-top-color:var(--good)} .moment.warn{border-top-color:var(--warn)} .moment.bad{border-top-color:var(--bad)}
+  .moment .where{font-size:13px;color:var(--muted);margin:0 0 10px}
+  .moment .where b{color:var(--ink)}
+  .think{font-size:16.5px;font-style:italic;margin:0 0 12px;padding-left:12px;border-left:3px solid #ffd54f}
+  .status{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px}
+  .good .status{background:var(--good-bg);color:var(--good)} .warn .status{background:var(--warn-bg);color:var(--warn)} .bad .status{background:var(--bad-bg);color:var(--bad)}
+
+  /* 2. Fixes */
+  .fix{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:12px;display:grid;grid-template-columns:34px 1fr;gap:4px 14px}
+  .fix > :not(.k){grid-column:2}
+  .fix .k{grid-row:1 / span 5;width:34px;height:34px;border-radius:10px;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:700}
+  .fix h3{margin:4px 0 8px;font-size:17px}
+  .ba{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:stretch;margin-bottom:10px}
+  .ba div{border-radius:10px;padding:10px 12px;font-size:14.5px}
+  .ba .b{background:var(--bad-bg);color:#7a2b25}
+  .ba .a{background:var(--good-bg);color:#1b5e20;font-weight:500}
+  .ba .arrow{display:grid;place-items:center;color:var(--muted);font-size:18px;padding:0}
+  .why{margin:0;font-size:14.5px;color:#3a3a3c}
+  .tags{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px}
+  .tag{font-size:12px;color:var(--muted);background:var(--soft);border-radius:999px;padding:2px 9px}
+  .tag.impact{color:var(--accent);background:#eef1ff}
+  .science{margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .science > div{border-radius:12px;padding:11px 13px;font-size:14px}
+  .principle{background:#f3f5ff;border:1px solid #dfe4ff}
+  .principle .lbl,.wisdom .lbl{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+  .principle b{display:block;margin-bottom:2px}
+  .principle p{margin:0 0 6px;color:#3a3a3c}
+  .principle p:last-child{margin-bottom:0}
+  .wisdom{background:#fffaf0;border:1px solid #f4e3bf}
+  .wisdom q{font-style:italic;display:block;margin-bottom:4px}
+  .wisdom .by{font-size:12.5px;color:var(--muted)}
+  .wisdom a{color:inherit}
+
+  /* 3. Keep */
+  .keep{background:var(--good-bg);border-radius:16px;padding:16px 20px;margin:0;list-style:none}
+  .keep li{padding:4px 0 4px 26px;position:relative}
+  .keep li::before{content:"✓";position:absolute;left:0;color:var(--good);font-weight:700}
+
+  footer{margin-top:40px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+  footer a{color:inherit}
+  @media (max-width:720px){ .verdict,.science{grid-template-columns:1fr} .ba{grid-template-columns:1fr} .ba .arrow{transform:rotate(90deg)} }
+  @media print{ body{background:#fff} .page{padding:0} }
 </style>
 </head>
 <body>
-<header>
-  <h1>Inside the user's head: {{PRODUCT}}</h1>
-  <p class="sub">Mind walked: {{PRIMARY MIND — arriving state of mind}}</p>
-  <div class="oneline"><strong>In one line:</strong> {{THE KEY INSIGHT AND FIX}}</div>
-</header>
+<div class="page">
 
-<main class="strip">
-  <!-- Example panel: copy one per step -->
-  <section class="panel bad">
-    <div class="step">Step 1 · Do I trust it?</div>
-    <div class="screen">{{Screen name}}</div>
-    <div class="shot">{{What's on the screen, in one line}}</div>
+  <p class="eyebrow">User Mind review · {{screen / flow / PRD / idea}}</p>
+  <h1>{{Product — screen or flow name}}</h1>
+
+  <!-- VERDICT -->
+  <section class="verdict">
     <div>
-      <div class="bubble">"{{Inner monologue — the user's real thought}}"</div>
-      <div class="who">— {{mind}}</div>
+      <p class="line">{{One sentence: what's good, then <b>the single most important problem</b>, then the fix.}}</p>
+      <p class="who">Seen through the eyes of: <strong>{{primary mind}}</strong>, {{arriving state of mind in a few words}}.</p>
     </div>
-    <div class="chips">
-      <span class="chip ev-strong">🟢 {{Principle}}</span>
-      <span class="chip ev-frame">⚪ {{Principle}}</span>
+    <div class="score" aria-label="7-question scorecard, now and after fixes">
+      <!-- Example row: score 3 now, 4 after -->
+      <div class="row"><span>Do I notice it?</span><span class="bar"><i class="now"></i><i class="now"></i><i class="now"></i><i class="gain"></i><i></i></span><span class="num">3 → 4</span></div>
+      <div class="row"><span>Do I get it?</span><span class="bar"><i></i><i></i><i></i><i></i><i></i></span><span class="num">? → ?</span></div>
+      <div class="row"><span>Do I want it?</span><span class="bar"><i></i><i></i><i></i><i></i><i></i></span><span class="num">? → ?</span></div>
+      <div class="row"><span>Can I do it now?</span><span class="bar"><i></i><i></i><i></i><i></i><i></i></span><span class="num">? → ?</span></div>
+      <div class="row"><span>Do I trust it?</span><span class="bar"><i></i><i></i><i></i><i></i><i></i></span><span class="num">? → ?</span></div>
+      <div class="row"><span>How did it feel?</span><span class="bar"><i></i><i></i><i></i><i></i><i></i></span><span class="num">? → ?</span></div>
+      <div class="row"><span>Will I come back?</span><span class="bar"><i></i><i></i><i></i><i></i><i></i></span><span class="num">? → ?</span></div>
+      <div class="legend"><span style="background:var(--ink)"></span>now <span style="border:2px solid var(--accent)"></span>after fixes</div>
     </div>
-    <div class="fix">
-      <b>Fix</b>
-      <div class="before">{{Current copy / layout}}</div>
-      <div class="after">{{New copy / layout}}</div>
-    </div>
-    <div class="art">{{One line of story, analogy or philosophy that makes it click}}</div>
   </section>
-</main>
 
-<footer>
-  <div class="legend">
-    <span class="ev-strong">🟢 strong evidence</span>
-    <span class="ev-mixed">🟡 mixed / conditional</span>
-    <span class="ev-shaky">🔴 shaky — hypothesis only</span>
-    <span class="ev-frame">⚪ framework / heuristic</span>
+  <!-- 1. JOURNEY: one card per step, thought only -->
+  <h2><span class="n">1</span> What the user is thinking</h2>
+  <div class="journey">
+    <div class="moment warn">
+      <p class="where"><b>{{Step name}}</b> · {{what's on screen, a few words}}</p>
+      <p class="think">“{{Inner monologue — the user's real thought, 1–2 lines}}”</p>
+      <span class="status">{{Hesitates}}</span>
+    </div>
   </div>
-  <p>Generated with the user-mind skill. Scores and verdicts are structured judgment — validate with the experiments in the review.</p>
-</footer>
+
+  <!-- 2. FIXES: top 3–5, ranked -->
+  <h2><span class="n">2</span> What to change</h2>
+  <div class="fix">
+    <div class="k">1</div>
+    <h3>{{Fix in a few words}}</h3>
+    <div class="ba"><div class="b">{{Before: current copy or behaviour}}</div><div class="arrow">→</div><div class="a">{{After: the exact new copy or behaviour}}</div></div>
+    <p class="why">{{Why, in one plain sentence about the user.}}</p>
+    <div class="tags"><span class="tag impact">{{High}} impact · {{low}} effort</span></div>
+    <div class="science">
+      <div class="principle"><span class="lbl">The psychology</span>
+        <b>{{Principle}} {{🟢/🟡/🔴/⚪}}</b><p>{{What it means, in one plain line, with the source.}}</p></div>
+      <div class="wisdom"><span class="lbl">Make it click</span>
+        <q>{{Public-domain or verified quote, or a paraphrased idea}}</q><span class="by">{{Who — paraphrased, with a link for modern voices — and one line tying it to this fix}}</span></div>
+    </div>
+  </div>
+
+  <!-- 3. KEEP -->
+  <h2><span class="n">3</span> What to keep</h2>
+  <ul class="keep">
+    <li>{{Something that works, and why users benefit}}</li>
+  </ul>
+  <div class="science" style="margin-top:10px">
+    <div class="principle"><span class="lbl">Why it works</span>
+      <b>{{Principle}} {{grade}}</b><p>{{One plain line.}}</p></div>
+    <div class="wisdom"><span class="lbl">Make it click</span>
+      <q>{{Quote or idea}}</q><span class="by">{{Source}}</span></div>
+  </div>
+
+  <footer>
+    Evidence: 🟢 strong · 🟡 mixed · 🔴 failed replication · ⚪ framework or heuristic.
+    Scores are structured judgment, not measurement; test the top fixes with experiments.
+    {{Any limits of this review, e.g. "Reviewed from a single screenshot."}}
+    Made with the <a href="https://github.com/varun-productmanager/user-mind">user-mind</a> skill.
+  </footer>
+</div>
 </body>
 </html>

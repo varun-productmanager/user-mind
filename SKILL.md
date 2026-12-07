@@ -33,7 +33,7 @@ Also available:
 - `references/ethics.md` — the light/dark test every recommendation must pass
 - `references/wisdom.md` — philosophy, design philosophies, thinkers and voices from X, and the rules for quoting them
 - `references/evidence.md` — the evidence scale, effects that failed replication, and famous misquotes to avoid
-- `assets/walkthrough.html` — a comic-strip template for a visual "thought bubble" walkthrough
+- `assets/walkthrough.html` — a one-page HTML summary template (verdict, thoughts, fixes with psychology and wisdom, what to keep)
 
 ## Process
 
@@ -123,7 +123,7 @@ Hypothesis format: "Because <principle>, we believe <change> will cause <behavio
 - <principle> — <evidence grade> — <one-line source>   (only those behind the fixes; ≤ ~12)
 ```
 
-If the user wants something visual or shareable, also produce the comic-strip walkthrough from `assets/walkthrough.html` (one panel per step: screen, thought bubble, principle chip with evidence colour, fix).
+If the user wants something visual or shareable, also produce the one-page HTML summary from `assets/walkthrough.html`. It reads top to bottom: the verdict and the 7-question scorecard, then what the user is thinking (thought bubbles only), then the top fixes (each with before → after, one line of why, and side-by-side boxes for the psychology or heuristic and a "make it click" line from a thinker or product leader), then what to keep. Keep principle names out of the story, and follow the quoting rules for the "make it click" lines. The comments at the top of the template give the rules.
 
 ## Writing guidance
 

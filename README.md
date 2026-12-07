@@ -40,7 +40,7 @@ Users never think "Hick's Law". At every step they silently ask seven questions,
 - **Ethics check**: a five-question light/dark test on every recommendation *and* on what's already in your design
 - **7-question scorecard**: now vs after fixes
 - **Experiments**: hypotheses, metrics and how to run them
-- **Optional comic strip**: an HTML "thought bubble" walkthrough you can drop into a deck
+- **Optional one-page HTML**: verdict and scorecard, what the user is thinking, fixes with the psychology and a line from a product leader, and what to keep. Shareable in a link or a deck
 
 **See full examples:** [a fitness-app onboarding design](examples/design-review.md) · [a PRD](examples/prd-review.md) · [a rough idea](examples/idea-review.md)
 
@@ -88,7 +88,7 @@ references/
   ethics.md               the light/dark test and deceptive patterns
   wisdom.md               philosophy, books, voices from X, and quoting rules
   evidence.md             evidence grades, failed replications, famous misquotes
-assets/walkthrough.html   comic-strip template
+assets/walkthrough.html   one-page HTML summary template
 examples/                 full sample outputs
 evals/                    test cases with the checks a good answer must pass
 ```
